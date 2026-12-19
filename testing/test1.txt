@@ -1,3 +1,8 @@
+TEST
+adding rebase troubleshooting
+new rebase 2
+new rebase
 new changes through cli
 new changes in git fetch
 ok2
+main
